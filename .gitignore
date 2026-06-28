@@ -1,0 +1,11 @@
+*.vcd
+*.out
+*.hex
+tb/cpu_test_prog.vh
+vivado/proj_*/
+out_*/
+*.jou
+*.log
+.Xil/
+__pycache__/
+work/
